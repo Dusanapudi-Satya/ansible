@@ -11,3 +11,7 @@
       ansible.builtin.debug:
         msg: "Hello AWS"
       tags: aws
+    - name: print message
+      ansible.builtin.debug:
+        msg: "Hi Satya"
+      tags: name

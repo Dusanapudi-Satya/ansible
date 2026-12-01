@@ -1,0 +1,13 @@
+- name: ping playbook
+  hosts: localhost
+  tasks: 
+    - name: ping the server
+      ansible.builtin.ping:
+    - name: print message
+      ansible.builtin.debug:
+        msg: "Hello Devops"
+      tags: devops
+    - name: print message
+      ansible.builtin.debug:
+        msg: "Hello AWS"
+      tags: aws
